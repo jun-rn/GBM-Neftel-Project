@@ -1,0 +1,5 @@
+task,model,n_patients,cv_folds,balanced_acc_mean,balanced_acc_std,roc_auc_mean,roc_auc_std
+GSE103224 vs GSE131928,LogisticRegression,48,5,1.0,0.0,1.0,0.0
+GSE103224 vs GSE131928,RandomForest,48,5,0.9875,0.025,1.0,0.0
+10X vs Smart-seq2 (GSE131928),LogisticRegression,41,5,0.7524,0.2464,0.8286,0.2148
+10X vs Smart-seq2 (GSE131928),RandomForest,41,5,0.6595,0.1161,0.8119,0.2038

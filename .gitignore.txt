@@ -1,0 +1,10 @@
+# Ignore large raw expression matrices
+*.tsv
+*.matrix.txt
+*_dense.csv
+*.h5ad
+
+# Ignore Python & system cache
+__pycache__/
+*.pyc
+.DS_Store

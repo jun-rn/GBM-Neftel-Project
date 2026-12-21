@@ -1,0 +1,3 @@
+technology,total_cells,reference_normal_cells,malignant_cells,malignant_pct,patients_total,patients_ge_30_cells
+Smart-seq2,7930,793,6574,82.9,35,33
+10X,16201,1621,7703,47.55,10,8
